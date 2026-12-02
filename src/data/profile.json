@@ -1,8 +1,8 @@
 {
   "site": {
-    "title": "Gianmarco Cavallo - Freelance front-end Developer",
-    "description": "I'm a developer based in Italy, passionate about user experience and specializing in engaging animations and micro-interactions. My primary tools of choice include: JavaScript, React, Solid.js, Astro, Svelte, and Node.js.",
-    "footer": {
+      "title": "Michael Sych - Freelance Web Developer",
+      "description": "I'm a freelance web developer based in Edmonton, Alberta, working under the name MS Tech. I'm finishing my Digital Media and IT diploma at NAIT.",
+      "footer": {
       "year": "2026",
       "prefix": "Built on",
       "frameworkName": "React",
@@ -11,16 +11,16 @@
     }
   },
   "seo": {
-    "personName": "Gianmarco",
-    "jobTitle": "Freelance Frontend Developer",
-    "worksFor": "Self-Employed",
-    "location": "Italy",
-    "countryCode": "IT",
-    "nationality": "Italy",
-    "publisherName": "Gianmarco",
+    "personName": "Michael Sych",
+    "jobTitle": "Freelance Web Developer",
+    "worksFor": "MS Tech",
+    "location": "Edmonton, Alberta",
+    "countryCode": "CA",
+    "nationality": "Canada",
+    "publisherName": "Michael Sych",
     "sameAs": [
-      "https://www.linkedin.com/in/gianmarco-cavallo/",
-      "https://github.com/Ladvace"
+      "https://www.linkedin.com/in/michaelsych",
+      "https://github.com/Pestis-sys"
     ]
   },
   "intro": {
