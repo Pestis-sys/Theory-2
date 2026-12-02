@@ -25,7 +25,7 @@
     "@unocss/preset-uno": "^66.6.2",
     "@unocss/reset": "^66.6.2",
     "@unocss/webpack": "^66.6.2",
-    "concurrently": "^9.2.1",
+    "concurrently": "^10.1.0",
     "eslint": "^9",
     "eslint-config-next": "16.1.6",
     "unocss": "^66.6.2"
