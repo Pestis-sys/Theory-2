@@ -1,8 +1,8 @@
 {
   "site": {
-      "title": "Michael Sych - Freelance Web Developer",
-      "description": "I'm a freelance web developer based in Edmonton, Alberta, working under the name MS Tech. I'm finishing my Digital Media and IT diploma at NAIT.",
-      "footer": {
+    "title": "Michael Sych - Freelance Web Developer",
+    "description": "I'm a freelance web developer based in Edmonton, Alberta, working under the name MS Tech. I'm finishing my Digital Media and IT diploma at NAIT.",
+    "footer": {
       "year": "2026",
       "prefix": "Built on",
       "frameworkName": "React",
@@ -25,26 +25,20 @@
   },
   "intro": {
     "welcomeLabel": "welcome",
-    "name": "Gianmarco Cavallo",
-    "summary": "a software developer with strong focus on the user experience, animations and micro interactions",
+    "name": "Michael Sych",
+    "summary": "a freelance web developer from Edmonton finishing a Digital Media and IT diploma at NAIT",
     "socialButtons": [
       {
         "ariaLabel": "github profile",
         "screenReaderLabel": "GitHub Profile",
         "icon": "ri:github-fill",
-        "url": "https://github.com/Ladvace"
+        "url": "https://github.com/Pestis-sys"
       },
       {
         "ariaLabel": "linkedin profile",
         "screenReaderLabel": "Linkedin Profile",
         "icon": "ri:linkedin-box-fill",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
-      },
-      {
-        "ariaLabel": "dribble profile",
-        "screenReaderLabel": "Dribble Profile",
-        "icon": "ri:dribbble-fill",
-        "url": "https://dribbble.com/Ladvace_Jace"
+        "url": "https://www.linkedin.com/in/michaelsych"
       }
     ],
     "supportLink": {
