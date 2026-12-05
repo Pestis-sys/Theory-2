@@ -110,7 +110,7 @@ export default function Home({ weather }) {
             <footer className="absolute inset-0 text-xs opacity-100 translate-y-0 transition-all duration-300 ease-out group-hover:-translate-y-3 group-hover:opacity-0 group-focus-within:-translate-y-3 group-focus-within:opacity-0">
               © {profileData.site.footer.year} · {profileData.site.footer.prefix}{" "}
               <a
-                className="text-red-500"
+                className="text-primary-500"
                 href={profileData.site.footer.frameworkUrl}
                 target="_blank"
               >
@@ -122,7 +122,7 @@ export default function Home({ weather }) {
               id="original-designer"
               className="absolute inset-0 text-xs opacity-0 translate-y-3 transition-all duration-300 ease-out group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:translate-y-0 group-focus-within:opacity-100"
             >
-              © 2024 · Originally Crafted with ♥️ using Astro by Gianmarco · See <a href="https://github.com/Ladvace/astro-bento-portfolio" target="_blank" rel="noreferrer" className="font-bold font-italic text-red-500">here</a>
+              © 2024 · Originally Crafted with ♥️ using Astro by Gianmarco · See <a href="https://github.com/Ladvace/astro-bento-portfolio" target="_blank" rel="noreferrer" className="font-bold font-italic text-primary-500">here</a>
             </footer>
           </div>
         </Card>
