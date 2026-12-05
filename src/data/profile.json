@@ -7,7 +7,7 @@
       "prefix": "Built on",
       "frameworkName": "React",
       "frameworkUrl": "https://react.dev/",
-      "author": "AI under the guidance of DanG-IT Professional"
+      "author": "Michael Sych"    
     }
   },
   "seo": {
@@ -41,14 +41,9 @@
         "url": "https://www.linkedin.com/in/michaelsych"
       }
     ],
-    "supportLink": {
-      "url": "https://ko-fi.com/M4M71O34X",
-      "imageSrc": "https://storage.ko-fi.com/cdn/kofi6.png?v=6",
-      "imageAlt": "Buy Me a Coffee at ko-fi.com"
-    },
     "image": {
-      "src": "/me.webp",
-      "alt": "memoji of gianmarco"
+      "src": "/michael.jpg",
+      "alt": "Photo of Michael Sych"
     }
   },
   "about": {
